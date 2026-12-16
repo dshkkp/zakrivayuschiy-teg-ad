@@ -6,6 +6,9 @@
   --accent-color: #000;
   --surface-color: #fff;
   --label-stroke-color: #fff;
+  --contour-color: #000;
+  --animation-fill-color: #ff0000;
+  --backdrop-color: rgb(0 0 0 / 75%);
   --content-width: clamp(320px, 260.56px + 30.52vw, 700px);
   --background-pattern:
     repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),

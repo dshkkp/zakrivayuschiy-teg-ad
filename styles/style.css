@@ -104,8 +104,103 @@
   line-height: 1.17;
 }
 
+.card__actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 5px;
+}
+
+.card__icon-button {
+  display: grid;
+  place-content: center;
+  inline-size: 39px;
+  block-size: 38px;
+  border: 2px solid transparent;
+  padding: 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.button {
+  border: 2px solid var(--accent-color);
+  color: var(--accent-color);
+  font-family: var(--font-accent);
+  font-size: 14px;
+  line-height: 0.9;
+  background-color: var(--surface-color);
+  cursor: pointer;
+}
+
+.card__like-button {
+  min-inline-size: 130px;
+  min-block-size: 38px;
+}
+
+.save-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-block-start: 50px;
+  margin-inline: auto;
+  padding: 15px 19px;
+}
+
+.save-dialog {
+  inline-size: min(calc(100% - 24px), 353px);
+  max-block-size: calc(100dvb - 24px);
+  border: 2px solid var(--accent-color);
+  padding: 30px;
+  color: var(--accent-color);
+  font-family: var(--font-accent);
+  font-size: 14px;
+  line-height: 1.5;
+  text-transform: uppercase;
+  background-color: var(--surface-color);
+}
+
+.save-dialog:not([open]) {
+  display: none;
+}
+
+.save-dialog[open] {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 30px 20px;
+}
+
+.save-dialog::backdrop {
+  background-color: var(--backdrop-color);
+}
+
+.save-dialog__form {
+  grid-column: 1 / -1;
+}
+
+.save-dialog__button {
+  inline-size: 100%;
+  min-block-size: 38px;
+  text-transform: inherit;
+}
+
 @media (width <= 375px) {
   .card__label {
     inset-inline-end: 11px;
+  }
+
+  .save-button {
+    flex-direction: column;
+  }
+
+  .save-button__icon {
+    inline-size: 28px;
+    block-size: 28px;
+  }
+
+  .save-dialog {
+    inline-size: min(calc(100% - 24px), 341px);
+    padding-inline: clamp(20px, 85vw - 252.5px, 40px);
   }
 }
