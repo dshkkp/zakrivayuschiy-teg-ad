@@ -8,6 +8,7 @@
   --label-stroke-color: #fff;
   --contour-color: #000;
   --animation-fill-color: #ff0000;
+  --button-text-color: #fff;
   --backdrop-color: rgb(0 0 0 / 75%);
   --content-width: clamp(320px, 260.56px + 30.52vw, 700px);
   --background-pattern:
