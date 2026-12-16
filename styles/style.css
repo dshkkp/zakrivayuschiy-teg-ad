@@ -22,7 +22,7 @@
   justify-items: center;
   gap: 20px;
   border: 2px solid var(--accent-color);
-  padding-block: clamp(120px, 114.37px + 1.502vw, 136px);
+  padding-block: clamp(120px, 116.48px + 0.939vw, 130px);
   font-family: var(--font-accent);
   line-height: 1;
   text-align: center;
@@ -32,7 +32,7 @@
 }
 
 .header__logo {
-  font-size: clamp(42px, 35.25px + 1.785vw, 65px);
+  font-size: clamp(42px, min(43.37px + 1.502vw, 14vw), 65px);
 }
 
 .header__title {
