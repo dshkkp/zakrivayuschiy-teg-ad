@@ -1,16 +1,41 @@
-/* Здесь вы напишете основную часть стилей страницы.
-
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
-
-*/
-
 .page {
   min-inline-size: 320px;
   min-block-size: 100dvb;
+  color: var(--accent-color);
+  font-family: var(--font-main);
+  font-size: 18px;
+  font-variation-settings: 'wght' var(--weight-text);
+  background-color: #d3d3d3;
+  background-image: var(--background-pattern);
+  background-attachment: fixed;
+  background-size: cover;
+  padding-block: 100px;
+}
+
+.content-width {
+  inline-size: min(100%, var(--content-width));
+  margin-inline: auto;
+}
+
+.header {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  border: 2px solid var(--accent-color);
+  padding-block: clamp(120px, 114.37px + 1.502vw, 136px);
+  font-family: var(--font-accent);
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+  background-color: var(--surface-color);
+  margin-block-end: 100px;
+}
+
+.header__logo {
+  font-size: clamp(42px, 35.25px + 1.785vw, 65px);
+}
+
+.header__title {
+  font-size: clamp(14px, 10.83px + 0.845vw, 23px);
+  font-weight: 400;
 }
