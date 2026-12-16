@@ -5,6 +5,7 @@
   --weight-heading: 700;
   --accent-color: #000;
   --surface-color: #fff;
+  --label-stroke-color: #fff;
   --content-width: clamp(320px, 260.56px + 30.52vw, 700px);
   --background-pattern:
     repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),

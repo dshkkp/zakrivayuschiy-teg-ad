@@ -39,3 +39,73 @@
   font-size: clamp(14px, 10.83px + 0.845vw, 23px);
   font-weight: 400;
 }
+
+.cards {
+  display: grid;
+  gap: 50px;
+}
+
+.card {
+  border: 2px solid var(--accent-color);
+  background-color: var(--surface-color);
+}
+
+.card__title {
+  padding: 4px 10px 6px;
+  font-size: inherit;
+  font-weight: var(--weight-heading);
+  font-variation-settings: 'wght' var(--weight-heading);
+  line-height: 1;
+}
+
+.card__media {
+  position: relative;
+  overflow: hidden;
+  border-block: 2px solid var(--accent-color);
+}
+
+.card__image {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+.card__label {
+  position: absolute;
+  inset-block-start: 25px;
+  inset-inline-end: 25px;
+  opacity: 0.5;
+  font-family: var(--font-accent);
+  font-size: 14px;
+  line-height: 1;
+  text-shadow:
+    -1px 0 var(--label-stroke-color),
+    1px 0 var(--label-stroke-color),
+    0 -1px var(--label-stroke-color),
+    0 1px var(--label-stroke-color);
+  mix-blend-mode: hard-light;
+}
+
+@supports (text-stroke: 1px #fff) or (-webkit-text-stroke: 1px #fff) {
+  .card__label {
+    text-shadow: none;
+    -webkit-text-stroke: 1px var(--label-stroke-color);
+    text-stroke: 1px var(--label-stroke-color);
+  }
+}
+
+.card__content {
+  display: grid;
+  gap: 25px;
+  padding: 25px;
+  line-height: 1.17;
+}
+
+@media (width <= 375px) {
+  .card__label {
+    inset-inline-end: 11px;
+  }
+}
